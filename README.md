@@ -1,31 +1,29 @@
-<<<<<<< HEAD
-# A Little World of Memories 💗
-Interactive scrapbook website for Mithu Didi. Pure HTML, CSS and vanilla JS.
+# 🎀 Little World of Memories
 
-## Run
-Open `index.html` in a browser (or use VS Code Live Server).
+*A little corner of the internet, made with lots of love.* 💗
 
-## Structure
-- `index.html` – all screens
-- `style.css` – design tokens, layout, components, animations
-- `script.js` – effects (hearts/sparkles) + screen flow + `CONFIG` (edit texts here)
-- `assets/images` – your photos
-- `assets/videos` – surprise video
-- `assets/music` – background music
-- `assets/fonts` – local fonts (Abril Fatface, Caveat, Patrick Hand), loaded via @font-face in style.css
+🌐 **Live Website:** [little-world-of-memories](https://sanskriti199.github.io/little-world-of-memories/)
 
-## Add your files (exact names)
-- `assets/videos/ready.mp4` – "are you ready" video
-- `assets/videos/final.mp4` – final video (after confetti)
-- `assets/music/better-together.mp3` – song
-- `assets/images/photo-01.jpeg` … `photo-19.jpeg` – memory thread photos
+## ✨ Features
 
-## Progress
-- [x] Scrapbook cover, Gate (Yes/No), "Are you ready?" video, Envelope + letter, Cassette player
-- [ ] Memory Thread (red string + polaroids)
-- [ ] Why you're my fav didi
-- [ ] Gift box + confetti + video + music
-=======
-# little-world-of-memories
-A little digital scrapbook filled with memories, love, photographs, and special surprises. Made with love using HTML, CSS and JavaScript.
->>>>>>> 7dcbdcb6ad4c0d171f966412e9743b4165e9f7f8
+- Interactive welcome screen
+- Personalised photo gallery with captions
+- Scrapbook-inspired UI and animations
+- Floating hearts, sparkles and decorations
+- Heartfelt messages and appreciation notes
+- Interactive surprise and gift section
+- Background music and final video surprise
+- Responsive design
+
+## 🛠️ Tech Stack
+
+- HTML5
+- CSS3
+- Vanilla JavaScript
+
+## 🌷 Made With Love
+
+Created with love, little memories, and countless tiny details.
+
+**Some people deserve more than just a message. They deserve their own little world.** 💗
+
