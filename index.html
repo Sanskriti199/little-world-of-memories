@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Little World of Memories 💗</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="paper" aria-hidden="true"></div>
+<div id="deco" aria-hidden="true"></div>
+<div id="fx" aria-hidden="true"></div>
+
+<main id="app">
+  <!-- SCREEN 1: Hi + Yes/No -->
+  <section class="screen active" id="s-gate">
+    <h1 class="big">Helloooo Didiiiii!</h1>
+    <p class="script">I made something for you..only for you 💗</p>
+    <p class="script sub">Do you want to see it or not???</p>
+    <div class="btn-row">
+      <button class="btn btn-yes" id="btn-yes">Yes</button>
+      <button class="btn btn-no" id="btn-no">No</button>
+    </div>
+  </section>
+
+  <!-- SCREEN 2: Are you ready? (your video) -->
+  <section class="screen" id="s-ready">
+    <h1 class="big">ARE YOU READY?</h1>
+    <p class="script">for the surprise??</p>
+    <div class="plain-video">
+      <!-- REPLACE: put your video at assets/videos/ready.mp4 -->
+      <video id="vid-ready" src="assets/videos/ready.mp4" playsinline muted controls controlslist="nodownload" disablepictureinpicture preload="auto"></video>
+    </div>
+    <p class="script sub hidden" id="ready-msg"></p>
+    <button class="btn hidden" id="btn-ready" data-next="s-letter">I'm ready! 💗</button>
+  </section>
+
+  <!-- SCREEN 3: Envelope + letter -->
+  <section class="screen full" id="s-letter">
+    <button class="envelope" id="envelope" aria-label="Open the letter">
+      <span class="env-back"></span><span class="env-paper"></span>
+      <span class="env-front"></span><span class="env-flap"></span><span class="env-heart">💗</span>
+    </button>
+    <p class="script" id="env-hint">Tap here to open 💌</p>
+    <div class="letter-card" id="letter-card"><p id="letter-text"></p></div>
+    <button class="btn hidden" id="btn-letter-next" data-next="s-thread">Next →</button>
+  </section>
+
+  <!-- SCREEN 4: Memory Thread (photos: assets/images/photo-01.jpeg ... photo-19.jpeg) -->
+  <section class="screen scroll" id="s-thread">
+    <h1 class="big">OUR MEMORY THREAD</h1>
+    <p class="script sub">Psst... keep scrolling, there's more love tucked away below 🎀</p>
+    <div class="thread" id="thread"></div>
+    <button class="btn" data-next="s-fav">Next →</button>
+  </section>
+
+  <!-- SCREEN 5: Why you're my fav didi (texts: CONFIG.reasons in script.js) -->
+  <section class="screen full" id="s-fav">
+    <h1 class="big">Why my world is a little better with you ♡</h1>
+    <p class="script sub rotate-hint">rotate your phone 🔄 to see all the cards at once</p>
+    <div class="cards" id="cards"></div>
+    <button class="btn" data-next="s-gift">And lastly, from the bottom of my heart...</button>
+  </section>
+
+  <!-- SCREEN 6: Gift box -->
+  <section class="screen" id="s-gift">
+    <h1 class="big">A little surprise, just for you! 💌</h1>
+    <button class="gift" id="gift" aria-label="Unwrap your little bundle of love">💗</button>
+    <p class="script sub">tap the heart ♡</p>
+  </section>
+
+  <!-- SCREEN 7: Final video (assets/videos/final.mp4), site stops here -->
+<section class="screen full" id="s-final">
+
+    <p class="script">
+        Loveeeee youuuuuuuuu soooo muchhhh Didiiiii 💗
+    </p>
+
+</section>
+
+<!-- Hidden final video: audio continues playing -->
+<video
+    id="vid-final"
+    src="./assets/videos/final.mp4"
+    playsinline
+    preload="auto"
+    style="display:none;">
+</video>
+
+</main>
+
+<!-- "No" pop-up -->
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="modal-card">
+    <p class="script" id="modal-text"></p>
+    <button class="btn btn-small" id="modal-ok">okayy🥺</button>
+  </div>
+</div>
+
+<div id="lightbox"><figure><img alt=""><p class="script"></p></figure></div>
+<canvas id="confetti"></canvas>
+
+<!-- Cassette music player (song: assets/music/better-together.mp3) -->
+<button id="cassette" aria-label="Play or pause music">
+  <span class="tape"><i class="reel"></i><i class="reel"></i></span>
+  <span class="tape-label">♪ Better Together</span>
+</button>
+
+<!-- Opening: scrapbook cover -->
+<div id="cover">
+  <div class="desk"></div>
+  <button class="book" id="book" aria-label="Tap to open">
+    <span class="face front">
+      <span class="stitch"></span>
+      <span class="ribbon"></span><span class="bow">🎀</span>
+      <span class="cover-title">A Little World<br>of Memories</span>
+      <span class="cover-sub">for Mithu Didi 💗</span>
+      <span class="doodle d1">✨</span><span class="doodle d2">🌸</span><span class="doodle d3">⭐</span>
+      <span class="tap">Tap to open</span>
+    </span>
+    <span class="face back"></span>
+  </button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
