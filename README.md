@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # A Little World of Memories 💗
 Interactive scrapbook website for Mithu Didi. Pure HTML, CSS and vanilla JS.
 
@@ -24,3 +25,7 @@ Open `index.html` in a browser (or use VS Code Live Server).
 - [ ] Memory Thread (red string + polaroids)
 - [ ] Why you're my fav didi
 - [ ] Gift box + confetti + video + music
+=======
+# little-world-of-memories
+A little digital scrapbook filled with memories, love, photographs, and special surprises. Made with love using HTML, CSS and JavaScript.
+>>>>>>> 7dcbdcb6ad4c0d171f966412e9743b4165e9f7f8
